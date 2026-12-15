@@ -1,0 +1,36 @@
+Analytix Domain RBAC Patch
+==========================
+
+NEW
+- backend/app/services/role_catalog.py
+- backend/scripts/migrate_domain_rbac.py
+- backend/tests/test_role_catalog.py
+- database/domain_rbac_platform_migration.sql
+- README_APPLY_DOMAIN_RBAC.md
+- DOMAIN_ROLE_CATALOG.md
+
+UPDATED
+- backend/app/services/tenant_provisioner.py
+- backend/app/services/tenant_resolver.py
+- backend/app/services/data_access.py
+- backend/app/services/tenant_validation.py
+- backend/app/routers/admin.py
+- backend/app/routers/data_access_admin.py
+- backend/app/routers/semantic_admin.py
+- backend/app/routers/semantic_learning.py
+- backend/app/routers/schema_annotations.py
+- backend/app/routers/metadata.py
+- backend/app/routers/use_cases.py
+- backend/app/routers/chat.py
+- backend/app/routers/dashboard.py
+- backend/app/routers/databricks.py
+- database/02_tenant_database_template.sql
+- database/tenant_lifecycle_hardening.sql
+- frontend/src/lib/api.ts
+- frontend/src/pages/AdminPages.tsx
+- frontend/src/pages/Dashboard.tsx
+- frontend/src/components/AppShell.tsx
+
+NOT INCLUDED / DO NOT REPLACE
+- frontend/src/pages/DataAccessPage.tsx
+  Your current local project already contains this newer page. The patch preserves it.

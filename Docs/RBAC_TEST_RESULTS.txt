@@ -1,0 +1,22 @@
+Analytix Domain RBAC Patch - Verification
+=========================================
+
+PASS: Backend Python compile (backend/app + backend/scripts)
+PASS: Frontend TypeScript check (tsc --noEmit)
+      Note: the uploaded base project predates DataAccessPage.tsx, so the test
+      used a temporary token-only compatibility stub. The stub is NOT included
+      in this patch because the user's current project already has the real page.
+PASS: 46 runnable backend unit/security tests
+      - role catalog and restrictive tab override tests
+      - tenant validation
+      - tenant provisioner safety
+      - intent context
+      - data-access precedence
+      - effective row scope
+      - row-filter compiler/security
+
+ENVIRONMENT LIMITATION:
+The separate tests/security/test_tenant_database_routing.py module was not
+collected in this Linux container because python-jose is not installed in this
+test environment. The project requirements.txt already contains
+python-jose==3.3.0. Run the full suite from the project's configured .venv.

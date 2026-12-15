@@ -1,0 +1,10 @@
+{
+  "logic": "and",
+  "conditions": [
+    {
+      "column_id": "<metadata-column-uuid-for-region>",
+      "operator": "eq",
+      "value": "West"
+    }
+  ]
+}
